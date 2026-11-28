@@ -1,6 +1,6 @@
 # INTERAMT Feed
 
-Letzte Aktualisierung: 2026-11-27T15:38:37.115Z
+Letzte Aktualisierung: 2026-11-28T14:34:19.835Z
 
 Sichtbare Treffer: 10
 
