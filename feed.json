@@ -5,9 +5,35 @@
     "radius_km": 50,
     "query": "(soziologie OR sozialwissenschaft OR sozialwissenschaften OR sozialwissenschaftliches OR medienwissenschaft OR medienwissenschaften OR Kommunikationswissenschaften OR Kommunikationswissenschaft OR Kommunikationswissenschaftliches OR kommunikationswissenschaften OR \"public health\") OR \"sozial- oder wirtschaftswissenschaftliches\""
   },
-  "generated_at": "2026-11-30T17:28:40.670Z",
+  "generated_at": "2026-12-02T00:31:41.243Z",
   "visible_results": 10,
   "jobs": [
+    {
+      "id": "1517811",
+      "employer": "Humboldt-Universität zu Berlin",
+      "title": "Wissenschaftliche*r Mitarbeiter*in (m/w/d) an der Professur für Medien und Wissen",
+      "grade": "",
+      "pay": "TV-L E 13",
+      "location": "10117 Berlin",
+      "distance": "3 km",
+      "workplace": "Hybrid",
+      "posted": "01.12.2026",
+      "deadline": "23.12.2026",
+      "row_text": "1517811 Stellenausschreibung öffnen | Humboldt-Universität zu Berlin | Wissenschaftliche*r Mitarbeiter*in (m/w/d) an der Professur für Medien und Wissen |  | TV-L E 13 | 10117 Berlin | 3 km | Hybrid | 01.12.2026 | 23.12.2026"
+    },
+    {
+      "id": "1517581",
+      "employer": "Robert Koch-Institut",
+      "title": "Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter HIV Resistenzanalyse (d/m/w)",
+      "grade": "",
+      "pay": "TVöD-Bund E 13",
+      "location": "13353 Berlin",
+      "distance": "7 km",
+      "workplace": "Hybrid",
+      "posted": "01.12.2026",
+      "deadline": "15.12.2026",
+      "row_text": "1517581 Stellenausschreibung öffnen | Robert Koch-Institut | Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter HIV Resistenzanalyse (d/m/w) |  | TVöD-Bund E 13 | 13353 Berlin | 7 km | Hybrid | 01.12.2026 | 15.12.2026"
+    },
     {
       "id": "1516781",
       "employer": "Stiftung Deutsches Historisches Museum",
@@ -111,32 +137,6 @@
       "posted": "26.11.2026",
       "deadline": "13.12.2026",
       "row_text": "1515896 Stellenausschreibung öffnen | Ministerium für Arbeit, Soziales, Gesundheit und gesellschaftlichen Zusammenhalt des Landes Brandenburg | Referentin/Referent (weiblich/männlich/divers) im Referat 44 \"Maßregelvollzug, Psychiatrie, Sucht\" | A13 | TV-L E 13 | 14467 Potsdam | 27 km | Hybrid | 26.11.2026 | 13.12.2026"
-    },
-    {
-      "id": "1515428",
-      "employer": "Humboldt-Universität zu Berlin",
-      "title": "Projektkoordinator*in für die \"Vernetzungsstelle METIS & GenderConsulting intersektional: Familiengerechtigkeit, Gleichstellung und Diversität (m/w/d)",
-      "grade": "",
-      "pay": "TV-L E 13",
-      "location": "10117 Berlin",
-      "distance": "3 km",
-      "workplace": "Hybrid",
-      "posted": "24.11.2026",
-      "deadline": "15.12.2026",
-      "row_text": "1515428 Stellenausschreibung öffnen | Humboldt-Universität zu Berlin | Projektkoordinator*in für die \"Vernetzungsstelle METIS & GenderConsulting intersektional: Familiengerechtigkeit, Gleichstellung und Diversität (m/w/d) |  | TV-L E 13 | 10117 Berlin | 3 km | Hybrid | 24.11.2026 | 15.12.2026"
-    },
-    {
-      "id": "1515190",
-      "employer": "Robert Koch-Institut",
-      "title": "Open Data Koordination Fach- und Forschungsdatenmanagement (d/m/w)",
-      "grade": "",
-      "pay": "TVöD-Bund E 13",
-      "location": "13353 Berlin",
-      "distance": "7 km",
-      "workplace": "Hybrid",
-      "posted": "26.11.2026",
-      "deadline": "20.12.2026",
-      "row_text": "1515190 Stellenausschreibung öffnen | Robert Koch-Institut | Open Data Koordination Fach- und Forschungsdatenmanagement (d/m/w) |  | TVöD-Bund E 13 | 13353 Berlin | 7 km | Hybrid | 26.11.2026 | 20.12.2026"
     }
   ]
 }

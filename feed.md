@@ -1,8 +1,28 @@
 # INTERAMT Feed
 
-Letzte Aktualisierung: 2026-11-30T17:28:40.670Z
+Letzte Aktualisierung: 2026-12-02T00:31:41.243Z
 
 Sichtbare Treffer: 10
+
+## 1517811 – Wissenschaftliche*r Mitarbeiter*in (m/w/d) an der Professur für Medien und Wissen
+
+- Arbeitgeber: Humboldt-Universität zu Berlin
+- Besoldung: 
+- Entgelt: TV-L E 13
+- Ort: 10117 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 01.12.2026
+- Frist: 23.12.2026
+
+## 1517581 – Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter HIV Resistenzanalyse (d/m/w)
+
+- Arbeitgeber: Robert Koch-Institut
+- Besoldung: 
+- Entgelt: TVöD-Bund E 13
+- Ort: 13353 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 01.12.2026
+- Frist: 15.12.2026
 
 ## 1516781 – Studentische Aushilfe (m/w/d) im Fachbereich Kinemathek und Zeughauskino der Abteilung Ausstellungen
 
@@ -83,24 +103,4 @@ Sichtbare Treffer: 10
 - Arbeitsort: Hybrid
 - Eingestellt: 26.11.2026
 - Frist: 13.12.2026
-
-## 1515428 – Projektkoordinator*in für die "Vernetzungsstelle METIS & GenderConsulting intersektional: Familiengerechtigkeit, Gleichstellung und Diversität (m/w/d)
-
-- Arbeitgeber: Humboldt-Universität zu Berlin
-- Besoldung: 
-- Entgelt: TV-L E 13
-- Ort: 10117 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 24.11.2026
-- Frist: 15.12.2026
-
-## 1515190 – Open Data Koordination Fach- und Forschungsdatenmanagement (d/m/w)
-
-- Arbeitgeber: Robert Koch-Institut
-- Besoldung: 
-- Entgelt: TVöD-Bund E 13
-- Ort: 13353 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 26.11.2026
-- Frist: 20.12.2026
 
