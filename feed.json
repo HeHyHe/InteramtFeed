@@ -5,9 +5,35 @@
     "radius_km": 50,
     "query": "(soziologie OR sozialwissenschaft OR sozialwissenschaften OR sozialwissenschaftliches OR medienwissenschaft OR medienwissenschaften OR Kommunikationswissenschaften OR Kommunikationswissenschaft OR Kommunikationswissenschaftliches OR kommunikationswissenschaften OR \"public health\") OR \"sozial- oder wirtschaftswissenschaftliches\""
   },
-  "generated_at": "2026-12-02T00:31:41.243Z",
+  "generated_at": "2026-12-03T05:40:29.882Z",
   "visible_results": 10,
   "jobs": [
+    {
+      "id": "1518121",
+      "employer": "Landeshauptstadt Potsdam",
+      "title": "Fachbereichsleitung (m/w/d) Öffentlicher Gesundheitsdienst",
+      "grade": "",
+      "pay": "TVöD-VKA E 15Ü",
+      "location": "14469 Potsdam",
+      "distance": "26 km",
+      "workplace": "Hybrid",
+      "posted": "02.12.2026",
+      "deadline": "06.01.2027",
+      "row_text": "1518121 Stellenausschreibung öffnen | Landeshauptstadt Potsdam | Fachbereichsleitung (m/w/d) Öffentlicher Gesundheitsdienst |  | TVöD-VKA E 15Ü | 14469 Potsdam | 26 km | Hybrid | 02.12.2026 | 06.01.2027"
+    },
+    {
+      "id": "1517992",
+      "employer": "Humboldt-Universität zu Berlin",
+      "title": "W3-Professur für \"Bildung und Entwicklung unter erschwerten Lernbedingungen\"",
+      "grade": "W3",
+      "pay": "",
+      "location": "10117 Berlin",
+      "distance": "3 km",
+      "workplace": "Hybrid",
+      "posted": "02.12.2026",
+      "deadline": "27.01.2027",
+      "row_text": "1517992 Stellenausschreibung öffnen | Humboldt-Universität zu Berlin | W3-Professur für \"Bildung und Entwicklung unter erschwerten Lernbedingungen\" | W3 |  | 10117 Berlin | 3 km | Hybrid | 02.12.2026 | 27.01.2027"
+    },
     {
       "id": "1517811",
       "employer": "Humboldt-Universität zu Berlin",
@@ -111,32 +137,6 @@
       "posted": "26.11.2026",
       "deadline": "10.12.2026",
       "row_text": "1516227 Stellenausschreibung öffnen | Landeshauptstadt Potsdam | Arbeitsgruppenleiter/-in (m/w/d) Digitalisierung |  | TVöD-VKA E 12 | 14469 Potsdam | 26 km | Vor Ort | 26.11.2026 | 10.12.2026"
-    },
-    {
-      "id": "1516076",
-      "employer": "Robert Koch-Institut",
-      "title": "Wissenschaftliche Mitarbeiterin / Wissenschaftlicher Mitarbeiter im EU-Pilotprojekt zur Erweiterung des EHIS (d/m/w)",
-      "grade": "",
-      "pay": "TVöD-Bund E 13",
-      "location": "13347 Berlin",
-      "distance": "7 km",
-      "workplace": "Hybrid",
-      "posted": "26.11.2026",
-      "deadline": "16.12.2026",
-      "row_text": "1516076 Stellenausschreibung öffnen | Robert Koch-Institut | Wissenschaftliche Mitarbeiterin / Wissenschaftlicher Mitarbeiter im EU-Pilotprojekt zur Erweiterung des EHIS (d/m/w) |  | TVöD-Bund E 13 | 13347 Berlin | 7 km | Hybrid | 26.11.2026 | 16.12.2026"
-    },
-    {
-      "id": "1515896",
-      "employer": "Ministerium für Arbeit, Soziales, Gesundheit und gesellschaftlichen Zusammenhalt des Landes Brandenburg",
-      "title": "Referentin/Referent (weiblich/männlich/divers) im Referat 44 \"Maßregelvollzug, Psychiatrie, Sucht\"",
-      "grade": "A13",
-      "pay": "TV-L E 13",
-      "location": "14467 Potsdam",
-      "distance": "27 km",
-      "workplace": "Hybrid",
-      "posted": "26.11.2026",
-      "deadline": "13.12.2026",
-      "row_text": "1515896 Stellenausschreibung öffnen | Ministerium für Arbeit, Soziales, Gesundheit und gesellschaftlichen Zusammenhalt des Landes Brandenburg | Referentin/Referent (weiblich/männlich/divers) im Referat 44 \"Maßregelvollzug, Psychiatrie, Sucht\" | A13 | TV-L E 13 | 14467 Potsdam | 27 km | Hybrid | 26.11.2026 | 13.12.2026"
     }
   ]
 }
