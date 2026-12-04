@@ -1,8 +1,98 @@
 # INTERAMT Feed
 
-Letzte Aktualisierung: 2026-12-03T05:40:29.882Z
+Letzte Aktualisierung: 2026-12-04T06:23:56.215Z
 
 Sichtbare Treffer: 10
+
+## 1518749 – Referentin/Referent (m/w/d) als stellvertretende Pressesprecherin/als stellvertretender Pressesprecher
+
+- Arbeitgeber: Bundesamt für Bevölkerungsschutz und Katastrophenhilfe
+- Besoldung: A13h - A14
+- Entgelt: TVöD-Bund E 14
+- Ort: 10117 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 03.12.2026
+- Frist: 20.12.2026
+
+## 1518715 – Sachbearbeitung in der Arbeitsgruppe - Ambulante Hilfe zur Pflege- (m/w/d)
+
+- Arbeitgeber: Bezirksamt Mitte von Berlin
+- Besoldung: 
+- Entgelt: TV-L E 9b
+- Ort: 13353 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 03.12.2026
+- Frist: 28.12.2026
+
+## 1518660 – Mitarbeiter:in Kommunikation (d/w/m)
+
+- Arbeitgeber: Deutsche Kinder- und Jugendstiftung (DKJS) GmbH
+- Besoldung: 
+- Entgelt: TV-L E 9b
+- Ort: 10963 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 03.12.2026
+- Frist: 27.12.2026
+
+## 1518657 – Bibliothekar/in für Mobile Bibliotheksdienste, zgl. Fahrer/in und stv. Leitung Fahrbibliothek (m/w/d)
+
+- Arbeitgeber: Bezirksamt Reinickendorf von Berlin
+- Besoldung: A10
+- Entgelt: TV-L E 9b
+- Ort: 13437 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 03.12.2026
+- Frist: 25.12.2026
+
+## 1518515 – Sachbearbeitung (m/w/d) im Anliegenmanagement
+
+- Arbeitgeber: Bezirksamt Spandau von Berlin
+- Besoldung: 
+- Entgelt: TV-L E 9b
+- Ort: 13597 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 03.12.2026
+- Frist: 31.12.2026
+
+## 1518492 – Dualer Studienplatz Öffentliche Verwaltung Brandenburg (LL.B.)
+
+- Arbeitgeber: Stadt Ludwigsfelde
+- Besoldung: 
+- Entgelt: 
+- Ort: 14974 Ludwigsfelde
+- Arbeitsort: Hybrid
+- Eingestellt: 03.12.2026
+- Frist: 17.01.2027
+
+## 1518434 – eine Referentin / einen Referenten (w / m / d) - Berlin
+
+- Arbeitgeber: Bundesministerium für Gesundheit
+- Besoldung: A13h
+- Entgelt: TVöD-Bund E 13
+- Ort: 10117 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 03.12.2026
+- Frist: 05.01.2027
+
+## 1518410 – Referent*in als "Data Scientist" (m/w/d)
+
+- Arbeitgeber: Bundesministerium für Arbeit und Soziales
+- Besoldung: A13h - A15
+- Entgelt: TVöD-Bund E 13 - TVöD-Bund E 15
+- Ort: 10117 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 03.12.2026
+- Frist: 16.12.2026
+
+## 1518388 – Referent*in (w/m/d) als Redenschreiber*in befristet
+
+- Arbeitgeber: Ministerium für Wissenschaft, Forschung und Kultur des Landes Brandenburg
+- Besoldung: 
+- Entgelt: TV-L E 13
+- Ort: 14467 Potsdam
+- Arbeitsort: Hybrid
+- Eingestellt: 03.12.2026
+- Frist: 20.12.2026
 
 ## 1518121 – Fachbereichsleitung (m/w/d) Öffentlicher Gesundheitsdienst
 
@@ -13,94 +103,4 @@ Sichtbare Treffer: 10
 - Arbeitsort: Hybrid
 - Eingestellt: 02.12.2026
 - Frist: 06.01.2027
-
-## 1517992 – W3-Professur für "Bildung und Entwicklung unter erschwerten Lernbedingungen"
-
-- Arbeitgeber: Humboldt-Universität zu Berlin
-- Besoldung: W3
-- Entgelt: 
-- Ort: 10117 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 02.12.2026
-- Frist: 27.01.2027
-
-## 1517811 – Wissenschaftliche*r Mitarbeiter*in (m/w/d) an der Professur für Medien und Wissen
-
-- Arbeitgeber: Humboldt-Universität zu Berlin
-- Besoldung: 
-- Entgelt: TV-L E 13
-- Ort: 10117 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 01.12.2026
-- Frist: 23.12.2026
-
-## 1517581 – Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter HIV Resistenzanalyse (d/m/w)
-
-- Arbeitgeber: Robert Koch-Institut
-- Besoldung: 
-- Entgelt: TVöD-Bund E 13
-- Ort: 13353 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 01.12.2026
-- Frist: 15.12.2026
-
-## 1516781 – Studentische Aushilfe (m/w/d) im Fachbereich Kinemathek und Zeughauskino der Abteilung Ausstellungen
-
-- Arbeitgeber: Stiftung Deutsches Historisches Museum
-- Besoldung: 
-- Entgelt: TVöD-Bund E 3
-- Ort: 10117 Berlin
-- Arbeitsort: Vor Ort
-- Eingestellt: 27.11.2026
-- Frist: 17.12.2026
-
-## 1516695 – Leitung (m/w/d) Jugendamt
-
-- Arbeitgeber: Bezirksamt Treptow-Köpenick von Berlin
-- Besoldung: B2
-- Entgelt: AT 2
-- Ort: 12489 Berlin
-- Arbeitsort: Vor Ort
-- Eingestellt: 27.11.2026
-- Frist: 11.12.2026
-
-## 1516424 – Transformationsmanager*in (m/w/d) Digitalisierung und Automatisierung
-
-- Arbeitgeber: Bundesstiftung Bauakademie
-- Besoldung: 
-- Entgelt: TVöD-Bund E 13
-- Ort: 10117 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 27.11.2026
-- Frist: 10.01.2027
-
-## 1516324 – Wissenschaftliche*r Mitarbeiter*in (m/w/d/k. A.)
-
-- Arbeitgeber: Dt. Zentrum f. lntegr.- u. Migrat.forsch. (DeZIM) e.V.
-- Besoldung: 
-- Entgelt: TVöD-Bund E 13
-- Ort: 10117 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 26.11.2026
-- Frist: 13.12.2026
-
-## 1516305 – Referatsleitung Prozessmanagement und Kulturentwicklung
-
-- Arbeitgeber: Berufsgenossenschaft der Bauwirtschaft
-- Besoldung: 
-- Entgelt: BG-AT E14
-- Ort: 10719 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 26.11.2026
-- Frist: 17.12.2026
-
-## 1516227 – Arbeitsgruppenleiter/-in (m/w/d) Digitalisierung
-
-- Arbeitgeber: Landeshauptstadt Potsdam
-- Besoldung: 
-- Entgelt: TVöD-VKA E 12
-- Ort: 14469 Potsdam
-- Arbeitsort: Vor Ort
-- Eingestellt: 26.11.2026
-- Frist: 10.12.2026
 
