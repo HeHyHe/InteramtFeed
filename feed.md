@@ -1,8 +1,18 @@
 # INTERAMT Feed
 
-Letzte Aktualisierung: 2026-12-06T14:44:23.205Z
+Letzte Aktualisierung: 2026-12-07T17:36:13.602Z
 
 Sichtbare Treffer: 10
+
+## 1519510 – Koordinator*in der Gesundheitsförderung/Suchthilfe (m/w/d)
+
+- Arbeitgeber: Bezirksamt Lichtenberg von Berlin
+- Besoldung: 
+- Entgelt: TV-L E 13
+- Ort: 10315 Berlin
+- Arbeitsort: Vor Ort
+- Eingestellt: 07.12.2026
+- Frist: 18.12.2026
 
 ## 1518749 – Referentin/Referent (m/w/d) als stellvertretende Pressesprecherin/als stellvertretender Pressesprecher
 
@@ -93,14 +103,4 @@ Sichtbare Treffer: 10
 - Arbeitsort: Hybrid
 - Eingestellt: 03.12.2026
 - Frist: 20.12.2026
-
-## 1518121 – Fachbereichsleitung (m/w/d) Öffentlicher Gesundheitsdienst
-
-- Arbeitgeber: Landeshauptstadt Potsdam
-- Besoldung: 
-- Entgelt: TVöD-VKA E 15Ü
-- Ort: 14469 Potsdam
-- Arbeitsort: Hybrid
-- Eingestellt: 02.12.2026
-- Frist: 06.01.2027
 

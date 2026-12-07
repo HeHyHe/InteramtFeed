@@ -5,9 +5,22 @@
     "radius_km": 50,
     "query": "(soziologie OR sozialwissenschaft OR sozialwissenschaften OR sozialwissenschaftliches OR medienwissenschaft OR medienwissenschaften OR Kommunikationswissenschaften OR Kommunikationswissenschaft OR Kommunikationswissenschaftliches OR kommunikationswissenschaften OR \"public health\") OR \"sozial- oder wirtschaftswissenschaftliches\""
   },
-  "generated_at": "2026-12-06T14:44:23.205Z",
+  "generated_at": "2026-12-07T17:36:13.602Z",
   "visible_results": 10,
   "jobs": [
+    {
+      "id": "1519510",
+      "employer": "Bezirksamt Lichtenberg von Berlin",
+      "title": "Koordinator*in der Gesundheitsförderung/Suchthilfe (m/w/d)",
+      "grade": "",
+      "pay": "TV-L E 13",
+      "location": "10315 Berlin",
+      "distance": "8 km",
+      "workplace": "Vor Ort",
+      "posted": "07.12.2026",
+      "deadline": "18.12.2026",
+      "row_text": "1519510 Stellenausschreibung öffnen | Bezirksamt Lichtenberg von Berlin | Koordinator*in der Gesundheitsförderung/Suchthilfe (m/w/d) |  | TV-L E 13 | 10315 Berlin | 8 km | Vor Ort | 07.12.2026 | 18.12.2026"
+    },
     {
       "id": "1518749",
       "employer": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
@@ -124,19 +137,6 @@
       "posted": "03.12.2026",
       "deadline": "20.12.2026",
       "row_text": "1518388 Stellenausschreibung öffnen | Ministerium für Wissenschaft, Forschung und Kultur des Landes Brandenburg | Referent*in (w/m/d) als Redenschreiber*in befristet |  | TV-L E 13 | 14467 Potsdam | 27 km | Hybrid | 03.12.2026 | 20.12.2026"
-    },
-    {
-      "id": "1518121",
-      "employer": "Landeshauptstadt Potsdam",
-      "title": "Fachbereichsleitung (m/w/d) Öffentlicher Gesundheitsdienst",
-      "grade": "",
-      "pay": "TVöD-VKA E 15Ü",
-      "location": "14469 Potsdam",
-      "distance": "26 km",
-      "workplace": "Hybrid",
-      "posted": "02.12.2026",
-      "deadline": "06.01.2027",
-      "row_text": "1518121 Stellenausschreibung öffnen | Landeshauptstadt Potsdam | Fachbereichsleitung (m/w/d) Öffentlicher Gesundheitsdienst |  | TVöD-VKA E 15Ü | 14469 Potsdam | 26 km | Hybrid | 02.12.2026 | 06.01.2027"
     }
   ]
 }
