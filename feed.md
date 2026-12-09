@@ -1,8 +1,38 @@
 # INTERAMT Feed
 
-Letzte Aktualisierung: 2026-12-08T17:14:02.198Z
+Letzte Aktualisierung: 2026-12-09T19:29:12.327Z
 
 Sichtbare Treffer: 10
+
+## 1520627 – Wissenschaftliche*r Mitarbeiter*in in der Abteilung Integration für das Projekt PRIME (m/w/d/k. A.)
+
+- Arbeitgeber: Dt. Zentrum f. lntegr.- u. Migrat.forsch. (DeZIM) e.V.
+- Besoldung: 
+- Entgelt: TVöD-Bund E 13
+- Ort: 10117 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 09.12.2026
+- Frist: 10.01.2027
+
+## 1520456 – Eine*n wissenschaftliche*n Mitarbeiter*in für das Wissensmanagement
+
+- Arbeitgeber: DIPF | Leibniz-Institut für Bildungsforschung und Bildungsinformation
+- Besoldung: 
+- Entgelt: TV-H E 13
+- Ort: 10243 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 09.12.2026
+- Frist: 10.01.2027
+
+## 1520405 – Wissenschaftliche*r Mitarbeiter*in (m/w/d) an der Professur für Kulturtechniken und Wissensgeschichte
+
+- Arbeitgeber: Humboldt-Universität zu Berlin
+- Besoldung: 
+- Entgelt: TV-L E 13
+- Ort: 10117 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 09.12.2026
+- Frist: 30.12.2026
 
 ## 1519510 – Koordinator*in der Gesundheitsförderung/Suchthilfe (m/w/d)
 
@@ -73,34 +103,4 @@ Sichtbare Treffer: 10
 - Arbeitsort: Hybrid
 - Eingestellt: 03.12.2026
 - Frist: 17.01.2027
-
-## 1518434 – eine Referentin / einen Referenten (w / m / d) - Berlin
-
-- Arbeitgeber: Bundesministerium für Gesundheit
-- Besoldung: A13h
-- Entgelt: TVöD-Bund E 13
-- Ort: 10117 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 03.12.2026
-- Frist: 05.01.2027
-
-## 1518410 – Referent*in als "Data Scientist" (m/w/d)
-
-- Arbeitgeber: Bundesministerium für Arbeit und Soziales
-- Besoldung: A13h - A15
-- Entgelt: TVöD-Bund E 13 - TVöD-Bund E 15
-- Ort: 10117 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 03.12.2026
-- Frist: 16.12.2026
-
-## 1518388 – Referent*in (w/m/d) als Redenschreiber*in befristet
-
-- Arbeitgeber: Ministerium für Wissenschaft, Forschung und Kultur des Landes Brandenburg
-- Besoldung: 
-- Entgelt: TV-L E 13
-- Ort: 14467 Potsdam
-- Arbeitsort: Hybrid
-- Eingestellt: 03.12.2026
-- Frist: 20.12.2026
 
