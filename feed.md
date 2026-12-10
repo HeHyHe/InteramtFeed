@@ -1,8 +1,18 @@
 # INTERAMT Feed
 
-Letzte Aktualisierung: 2026-12-09T19:29:12.327Z
+Letzte Aktualisierung: 2026-12-10T21:26:20.942Z
 
 Sichtbare Treffer: 10
+
+## 1521096 – Arbeitsgruppenleiter/-in (m/w/d) Medienbildung
+
+- Arbeitgeber: Landeshauptstadt Potsdam
+- Besoldung: 
+- Entgelt: TVöD-VKA E 11
+- Ort: 14469 Potsdam
+- Arbeitsort: Hybrid
+- Eingestellt: 10.12.2026
+- Frist: 04.01.2027
 
 ## 1520627 – Wissenschaftliche*r Mitarbeiter*in in der Abteilung Integration für das Projekt PRIME (m/w/d/k. A.)
 
@@ -93,14 +103,4 @@ Sichtbare Treffer: 10
 - Arbeitsort: Hybrid
 - Eingestellt: 03.12.2026
 - Frist: 31.12.2026
-
-## 1518492 – Dualer Studienplatz Öffentliche Verwaltung Brandenburg (LL.B.)
-
-- Arbeitgeber: Stadt Ludwigsfelde
-- Besoldung: 
-- Entgelt: 
-- Ort: 14974 Ludwigsfelde
-- Arbeitsort: Hybrid
-- Eingestellt: 03.12.2026
-- Frist: 17.01.2027
 

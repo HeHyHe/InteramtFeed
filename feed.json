@@ -5,9 +5,22 @@
     "radius_km": 50,
     "query": "(soziologie OR sozialwissenschaft OR sozialwissenschaften OR sozialwissenschaftliches OR medienwissenschaft OR medienwissenschaften OR Kommunikationswissenschaften OR Kommunikationswissenschaft OR Kommunikationswissenschaftliches OR kommunikationswissenschaften OR \"public health\") OR \"sozial- oder wirtschaftswissenschaftliches\""
   },
-  "generated_at": "2026-12-09T19:29:12.327Z",
+  "generated_at": "2026-12-10T21:26:20.942Z",
   "visible_results": 10,
   "jobs": [
+    {
+      "id": "1521096",
+      "employer": "Landeshauptstadt Potsdam",
+      "title": "Arbeitsgruppenleiter/-in (m/w/d) Medienbildung",
+      "grade": "",
+      "pay": "TVöD-VKA E 11",
+      "location": "14469 Potsdam",
+      "distance": "26 km",
+      "workplace": "Hybrid",
+      "posted": "10.12.2026",
+      "deadline": "04.01.2027",
+      "row_text": "1521096 Stellenausschreibung öffnen | Landeshauptstadt Potsdam | Arbeitsgruppenleiter/-in (m/w/d) Medienbildung |  | TVöD-VKA E 11 | 14469 Potsdam | 26 km | Hybrid | 10.12.2026 | 04.01.2027"
+    },
     {
       "id": "1520627",
       "employer": "Dt. Zentrum f. lntegr.- u. Migrat.forsch. (DeZIM) e.V.",
@@ -124,19 +137,6 @@
       "posted": "03.12.2026",
       "deadline": "31.12.2026",
       "row_text": "1518515 Stellenausschreibung öffnen | Bezirksamt Spandau von Berlin | Sachbearbeitung (m/w/d) im Anliegenmanagement |  | TV-L E 9b | 13597 Berlin | 15 km | Hybrid | 03.12.2026 | 31.12.2026"
-    },
-    {
-      "id": "1518492",
-      "employer": "Stadt Ludwigsfelde",
-      "title": "Dualer Studienplatz Öffentliche Verwaltung Brandenburg (LL.B.)",
-      "grade": "",
-      "pay": "",
-      "location": "14974 Ludwigsfelde",
-      "distance": "25 km",
-      "workplace": "Hybrid",
-      "posted": "03.12.2026",
-      "deadline": "17.01.2027",
-      "row_text": "1518492 Stellenausschreibung öffnen | Stadt Ludwigsfelde | Dualer Studienplatz Öffentliche Verwaltung Brandenburg (LL.B.) |  |  | 14974 Ludwigsfelde | 25 km | Hybrid | 03.12.2026 | 17.01.2027"
     }
   ]
 }
