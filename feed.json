@@ -5,9 +5,61 @@
     "radius_km": 50,
     "query": "(soziologie OR sozialwissenschaft OR sozialwissenschaften OR sozialwissenschaftliches OR medienwissenschaft OR medienwissenschaften OR Kommunikationswissenschaften OR Kommunikationswissenschaft OR Kommunikationswissenschaftliches OR kommunikationswissenschaften OR \"public health\") OR \"sozial- oder wirtschaftswissenschaftliches\""
   },
-  "generated_at": "2026-12-13T20:25:29.307Z",
+  "generated_at": "2026-12-14T23:35:48.428Z",
   "visible_results": 10,
   "jobs": [
+    {
+      "id": "1522137",
+      "employer": "Medizinischer Dienst Bund",
+      "title": "Produktmanagerin / Produktmanager für digitale Produkte (m/w/d) in Berlin",
+      "grade": "",
+      "pay": "TVöD-Bund E 10 - TVöD-Bund E 12",
+      "location": "10589 Berlin",
+      "distance": "8 km",
+      "workplace": "Hybrid",
+      "posted": "14.12.2026",
+      "deadline": "13.01.2027",
+      "row_text": "1522137 Stellenausschreibung öffnen | Medizinischer Dienst Bund | Produktmanagerin / Produktmanager für digitale Produkte (m/w/d) in Berlin |  | TVöD-Bund E 10 - TVöD-Bund E 12 | 10589 Berlin | 8 km | Hybrid | 14.12.2026 | 13.01.2027"
+    },
+    {
+      "id": "1522101",
+      "employer": "NOW GmbH - Nationale Organisation für den Wandel in der Mobilität",
+      "title": "Manager*in Kommunikation & kommunale Netzwerke",
+      "grade": "",
+      "pay": "TVöD-Bund E 12 - TVöD-Bund E 13",
+      "location": "10623 Berlin",
+      "distance": "8 km",
+      "workplace": "Hybrid",
+      "posted": "14.12.2026",
+      "deadline": "30.12.2026",
+      "row_text": "1522101 Stellenausschreibung öffnen | NOW GmbH - Nationale Organisation für den Wandel in der Mobilität | Manager*in Kommunikation & kommunale Netzwerke |  | TVöD-Bund E 12 - TVöD-Bund E 13 | 10623 Berlin | 8 km | Hybrid | 14.12.2026 | 30.12.2026"
+    },
+    {
+      "id": "1522092",
+      "employer": "Senatsverwaltung für Wissenschaft, Gesundheit und Pflege",
+      "title": "Geschäftsstelle der Abteilungsleitung Zentrales",
+      "grade": "",
+      "pay": "TV-L E 9b",
+      "location": "10969 Berlin",
+      "distance": "0 km",
+      "workplace": "Hybrid",
+      "posted": "14.12.2026",
+      "deadline": "04.01.2027",
+      "row_text": "1522092 Stellenausschreibung öffnen | Senatsverwaltung für Wissenschaft, Gesundheit und Pflege | Geschäftsstelle der Abteilungsleitung Zentrales |  | TV-L E 9b | 10969 Berlin | 0 km | Hybrid | 14.12.2026 | 04.01.2027"
+    },
+    {
+      "id": "1521907",
+      "employer": "Bundesamt für Verfassungsschutz",
+      "title": "Experte (m/w/d) für die Informationsgewinnung mittels OSINT mit sehr guten Kenntnissen in Arabisch",
+      "grade": "A11",
+      "pay": "TVöD-Bund E 11",
+      "location": "12435 Berlin",
+      "distance": "6 km",
+      "workplace": "Vor Ort",
+      "posted": "14.12.2026",
+      "deadline": "11.01.2027",
+      "row_text": "1521907 Stellenausschreibung öffnen | Bundesamt für Verfassungsschutz | Experte (m/w/d) für die Informationsgewinnung mittels OSINT mit sehr guten Kenntnissen in Arabisch | A11 | TVöD-Bund E 11 | 12435 Berlin | 6 km | Vor Ort | 14.12.2026 | 11.01.2027"
+    },
     {
       "id": "1521096",
       "employer": "Landeshauptstadt Potsdam",
@@ -85,58 +137,6 @@
       "posted": "03.12.2026",
       "deadline": "20.12.2026",
       "row_text": "1518749 Stellenausschreibung öffnen | Bundesamt für Bevölkerungsschutz und Katastrophenhilfe | Referentin/Referent (m/w/d) als stellvertretende Pressesprecherin/als stellvertretender Pressesprecher | A13h - A14 | TVöD-Bund E 14 | 10117 Berlin | 3 km | Hybrid | 03.12.2026 | 20.12.2026"
-    },
-    {
-      "id": "1518715",
-      "employer": "Bezirksamt Mitte von Berlin",
-      "title": "Sachbearbeitung in der Arbeitsgruppe - Ambulante Hilfe zur Pflege- (m/w/d)",
-      "grade": "",
-      "pay": "TV-L E 9b",
-      "location": "13353 Berlin",
-      "distance": "7 km",
-      "workplace": "Hybrid",
-      "posted": "03.12.2026",
-      "deadline": "28.12.2026",
-      "row_text": "1518715 Stellenausschreibung öffnen | Bezirksamt Mitte von Berlin | Sachbearbeitung in der Arbeitsgruppe - Ambulante Hilfe zur Pflege- (m/w/d) |  | TV-L E 9b | 13353 Berlin | 7 km | Hybrid | 03.12.2026 | 28.12.2026"
-    },
-    {
-      "id": "1518660",
-      "employer": "Deutsche Kinder- und Jugendstiftung (DKJS) GmbH",
-      "title": "Mitarbeiter:in Kommunikation (d/w/m)",
-      "grade": "",
-      "pay": "TV-L E 9b",
-      "location": "10963 Berlin",
-      "distance": "0 km",
-      "workplace": "Hybrid",
-      "posted": "03.12.2026",
-      "deadline": "27.12.2026",
-      "row_text": "1518660 Stellenausschreibung öffnen | Deutsche Kinder- und Jugendstiftung (DKJS) GmbH | Mitarbeiter:in Kommunikation (d/w/m) |  | TV-L E 9b | 10963 Berlin | 0 km | Hybrid | 03.12.2026 | 27.12.2026"
-    },
-    {
-      "id": "1518657",
-      "employer": "Bezirksamt Reinickendorf von Berlin",
-      "title": "Bibliothekar/in für Mobile Bibliotheksdienste, zgl. Fahrer/in und stv. Leitung Fahrbibliothek (m/w/d)",
-      "grade": "A10",
-      "pay": "TV-L E 9b",
-      "location": "13437 Berlin",
-      "distance": "12 km",
-      "workplace": "Hybrid",
-      "posted": "03.12.2026",
-      "deadline": "25.12.2026",
-      "row_text": "1518657 Stellenausschreibung öffnen | Bezirksamt Reinickendorf von Berlin | Bibliothekar/in für Mobile Bibliotheksdienste, zgl. Fahrer/in und stv. Leitung Fahrbibliothek (m/w/d) | A10 | TV-L E 9b | 13437 Berlin | 12 km | Hybrid | 03.12.2026 | 25.12.2026"
-    },
-    {
-      "id": "1518515",
-      "employer": "Bezirksamt Spandau von Berlin",
-      "title": "Sachbearbeitung (m/w/d) im Anliegenmanagement",
-      "grade": "",
-      "pay": "TV-L E 9b",
-      "location": "13597 Berlin",
-      "distance": "15 km",
-      "workplace": "Hybrid",
-      "posted": "03.12.2026",
-      "deadline": "31.12.2026",
-      "row_text": "1518515 Stellenausschreibung öffnen | Bezirksamt Spandau von Berlin | Sachbearbeitung (m/w/d) im Anliegenmanagement |  | TV-L E 9b | 13597 Berlin | 15 km | Hybrid | 03.12.2026 | 31.12.2026"
     }
   ]
 }

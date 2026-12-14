@@ -1,8 +1,48 @@
 # INTERAMT Feed
 
-Letzte Aktualisierung: 2026-12-13T20:25:29.307Z
+Letzte Aktualisierung: 2026-12-14T23:35:48.428Z
 
 Sichtbare Treffer: 10
+
+## 1522137 – Produktmanagerin / Produktmanager für digitale Produkte (m/w/d) in Berlin
+
+- Arbeitgeber: Medizinischer Dienst Bund
+- Besoldung: 
+- Entgelt: TVöD-Bund E 10 - TVöD-Bund E 12
+- Ort: 10589 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 14.12.2026
+- Frist: 13.01.2027
+
+## 1522101 – Manager*in Kommunikation & kommunale Netzwerke
+
+- Arbeitgeber: NOW GmbH - Nationale Organisation für den Wandel in der Mobilität
+- Besoldung: 
+- Entgelt: TVöD-Bund E 12 - TVöD-Bund E 13
+- Ort: 10623 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 14.12.2026
+- Frist: 30.12.2026
+
+## 1522092 – Geschäftsstelle der Abteilungsleitung Zentrales
+
+- Arbeitgeber: Senatsverwaltung für Wissenschaft, Gesundheit und Pflege
+- Besoldung: 
+- Entgelt: TV-L E 9b
+- Ort: 10969 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 14.12.2026
+- Frist: 04.01.2027
+
+## 1521907 – Experte (m/w/d) für die Informationsgewinnung mittels OSINT mit sehr guten Kenntnissen in Arabisch
+
+- Arbeitgeber: Bundesamt für Verfassungsschutz
+- Besoldung: A11
+- Entgelt: TVöD-Bund E 11
+- Ort: 12435 Berlin
+- Arbeitsort: Vor Ort
+- Eingestellt: 14.12.2026
+- Frist: 11.01.2027
 
 ## 1521096 – Arbeitsgruppenleiter/-in (m/w/d) Medienbildung
 
@@ -63,44 +103,4 @@ Sichtbare Treffer: 10
 - Arbeitsort: Hybrid
 - Eingestellt: 03.12.2026
 - Frist: 20.12.2026
-
-## 1518715 – Sachbearbeitung in der Arbeitsgruppe - Ambulante Hilfe zur Pflege- (m/w/d)
-
-- Arbeitgeber: Bezirksamt Mitte von Berlin
-- Besoldung: 
-- Entgelt: TV-L E 9b
-- Ort: 13353 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 03.12.2026
-- Frist: 28.12.2026
-
-## 1518660 – Mitarbeiter:in Kommunikation (d/w/m)
-
-- Arbeitgeber: Deutsche Kinder- und Jugendstiftung (DKJS) GmbH
-- Besoldung: 
-- Entgelt: TV-L E 9b
-- Ort: 10963 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 03.12.2026
-- Frist: 27.12.2026
-
-## 1518657 – Bibliothekar/in für Mobile Bibliotheksdienste, zgl. Fahrer/in und stv. Leitung Fahrbibliothek (m/w/d)
-
-- Arbeitgeber: Bezirksamt Reinickendorf von Berlin
-- Besoldung: A10
-- Entgelt: TV-L E 9b
-- Ort: 13437 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 03.12.2026
-- Frist: 25.12.2026
-
-## 1518515 – Sachbearbeitung (m/w/d) im Anliegenmanagement
-
-- Arbeitgeber: Bezirksamt Spandau von Berlin
-- Besoldung: 
-- Entgelt: TV-L E 9b
-- Ort: 13597 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 03.12.2026
-- Frist: 31.12.2026
 
