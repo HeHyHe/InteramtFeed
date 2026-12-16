@@ -1,8 +1,28 @@
 # INTERAMT Feed
 
-Letzte Aktualisierung: 2026-12-14T23:35:48.428Z
+Letzte Aktualisierung: 2026-12-16T01:36:50.316Z
 
 Sichtbare Treffer: 10
+
+## 1522669 – Sachbearbeiter/-in (m/w/d) Integrationsbegleitung
+
+- Arbeitgeber: Landeshauptstadt Potsdam
+- Besoldung: 
+- Entgelt: TVöD-VKA E 9c
+- Ort: 14469 Potsdam
+- Arbeitsort: Hybrid
+- Eingestellt: 15.12.2026
+- Frist: 05.01.2027
+
+## 1522576 – eine Referentin / einen Referenten. (w / m / d) - Berlin
+
+- Arbeitgeber: Bundesministerium für Gesundheit
+- Besoldung: A13h
+- Entgelt: TVöD-Bund E 13
+- Ort: 10117 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 15.12.2026
+- Frist: 06.01.2027
 
 ## 1522137 – Produktmanagerin / Produktmanager für digitale Produkte (m/w/d) in Berlin
 
@@ -83,24 +103,4 @@ Sichtbare Treffer: 10
 - Arbeitsort: Hybrid
 - Eingestellt: 09.12.2026
 - Frist: 30.12.2026
-
-## 1519510 – Koordinator*in der Gesundheitsförderung/Suchthilfe (m/w/d)
-
-- Arbeitgeber: Bezirksamt Lichtenberg von Berlin
-- Besoldung: 
-- Entgelt: TV-L E 13
-- Ort: 10315 Berlin
-- Arbeitsort: Vor Ort
-- Eingestellt: 07.12.2026
-- Frist: 18.12.2026
-
-## 1518749 – Referentin/Referent (m/w/d) als stellvertretende Pressesprecherin/als stellvertretender Pressesprecher
-
-- Arbeitgeber: Bundesamt für Bevölkerungsschutz und Katastrophenhilfe
-- Besoldung: A13h - A14
-- Entgelt: TVöD-Bund E 14
-- Ort: 10117 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 03.12.2026
-- Frist: 20.12.2026
 

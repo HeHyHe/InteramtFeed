@@ -5,9 +5,35 @@
     "radius_km": 50,
     "query": "(soziologie OR sozialwissenschaft OR sozialwissenschaften OR sozialwissenschaftliches OR medienwissenschaft OR medienwissenschaften OR Kommunikationswissenschaften OR Kommunikationswissenschaft OR Kommunikationswissenschaftliches OR kommunikationswissenschaften OR \"public health\") OR \"sozial- oder wirtschaftswissenschaftliches\""
   },
-  "generated_at": "2026-12-14T23:35:48.428Z",
+  "generated_at": "2026-12-16T01:36:50.316Z",
   "visible_results": 10,
   "jobs": [
+    {
+      "id": "1522669",
+      "employer": "Landeshauptstadt Potsdam",
+      "title": "Sachbearbeiter/-in (m/w/d) Integrationsbegleitung",
+      "grade": "",
+      "pay": "TVöD-VKA E 9c",
+      "location": "14469 Potsdam",
+      "distance": "26 km",
+      "workplace": "Hybrid",
+      "posted": "15.12.2026",
+      "deadline": "05.01.2027",
+      "row_text": "1522669 Stellenausschreibung öffnen | Landeshauptstadt Potsdam | Sachbearbeiter/-in (m/w/d) Integrationsbegleitung |  | TVöD-VKA E 9c | 14469 Potsdam | 26 km | Hybrid | 15.12.2026 | 05.01.2027"
+    },
+    {
+      "id": "1522576",
+      "employer": "Bundesministerium für Gesundheit",
+      "title": "eine Referentin / einen Referenten. (w / m / d) - Berlin",
+      "grade": "A13h",
+      "pay": "TVöD-Bund E 13",
+      "location": "10117 Berlin",
+      "distance": "3 km",
+      "workplace": "Hybrid",
+      "posted": "15.12.2026",
+      "deadline": "06.01.2027",
+      "row_text": "1522576 Stellenausschreibung öffnen | Bundesministerium für Gesundheit | eine Referentin / einen Referenten. (w / m / d) - Berlin | A13h | TVöD-Bund E 13 | 10117 Berlin | 3 km | Hybrid | 15.12.2026 | 06.01.2027"
+    },
     {
       "id": "1522137",
       "employer": "Medizinischer Dienst Bund",
@@ -111,32 +137,6 @@
       "posted": "09.12.2026",
       "deadline": "30.12.2026",
       "row_text": "1520405 Stellenausschreibung öffnen | Humboldt-Universität zu Berlin | Wissenschaftliche*r Mitarbeiter*in (m/w/d) an der Professur für Kulturtechniken und Wissensgeschichte |  | TV-L E 13 | 10117 Berlin | 3 km | Hybrid | 09.12.2026 | 30.12.2026"
-    },
-    {
-      "id": "1519510",
-      "employer": "Bezirksamt Lichtenberg von Berlin",
-      "title": "Koordinator*in der Gesundheitsförderung/Suchthilfe (m/w/d)",
-      "grade": "",
-      "pay": "TV-L E 13",
-      "location": "10315 Berlin",
-      "distance": "8 km",
-      "workplace": "Vor Ort",
-      "posted": "07.12.2026",
-      "deadline": "18.12.2026",
-      "row_text": "1519510 Stellenausschreibung öffnen | Bezirksamt Lichtenberg von Berlin | Koordinator*in der Gesundheitsförderung/Suchthilfe (m/w/d) |  | TV-L E 13 | 10315 Berlin | 8 km | Vor Ort | 07.12.2026 | 18.12.2026"
-    },
-    {
-      "id": "1518749",
-      "employer": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe",
-      "title": "Referentin/Referent (m/w/d) als stellvertretende Pressesprecherin/als stellvertretender Pressesprecher",
-      "grade": "A13h - A14",
-      "pay": "TVöD-Bund E 14",
-      "location": "10117 Berlin",
-      "distance": "3 km",
-      "workplace": "Hybrid",
-      "posted": "03.12.2026",
-      "deadline": "20.12.2026",
-      "row_text": "1518749 Stellenausschreibung öffnen | Bundesamt für Bevölkerungsschutz und Katastrophenhilfe | Referentin/Referent (m/w/d) als stellvertretende Pressesprecherin/als stellvertretender Pressesprecher | A13h - A14 | TVöD-Bund E 14 | 10117 Berlin | 3 km | Hybrid | 03.12.2026 | 20.12.2026"
     }
   ]
 }
