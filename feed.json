@@ -5,9 +5,35 @@
     "radius_km": 50,
     "query": "(soziologie OR sozialwissenschaft OR sozialwissenschaften OR sozialwissenschaftliches OR medienwissenschaft OR medienwissenschaften OR Kommunikationswissenschaften OR Kommunikationswissenschaft OR Kommunikationswissenschaftliches OR kommunikationswissenschaften OR \"public health\") OR \"sozial- oder wirtschaftswissenschaftliches\""
   },
-  "generated_at": "2026-12-16T01:36:50.316Z",
+  "generated_at": "2026-12-16T16:20:47.255Z",
   "visible_results": 10,
   "jobs": [
+    {
+      "id": "1523300",
+      "employer": "DIPF | Leibniz-Institut für Bildungsforschung und Bildungsinformation",
+      "title": "Eine*n wissenschaftliche*n Mitarbeiter*in für Transferprozesse und Länderkooperationen",
+      "grade": "",
+      "pay": "TV-H E 13",
+      "location": "10243 Berlin",
+      "distance": "4 km",
+      "workplace": "Hybrid",
+      "posted": "16.12.2026",
+      "deadline": "15.01.2027",
+      "row_text": "1523300 Stellenausschreibung öffnen | DIPF | Leibniz-Institut für Bildungsforschung und Bildungsinformation | Eine*n wissenschaftliche*n Mitarbeiter*in für Transferprozesse und Länderkooperationen |  | TV-H E 13 | 10243 Berlin | 4 km | Hybrid | 16.12.2026 | 15.01.2027"
+    },
+    {
+      "id": "1522785",
+      "employer": "Bundesministerium für Verkehr",
+      "title": "Referentin/Referent für Bundesverkehrswegeplanung, Investitionspolitik im Referat G 11 (m/w/d)",
+      "grade": "A13h - A16",
+      "pay": "TVÖD-13 - TVÖD-SV",
+      "location": "10115 Berlin",
+      "distance": "3 km",
+      "workplace": "",
+      "posted": "15.12.2026",
+      "deadline": "05.01.2027",
+      "row_text": "1522785 Stellenausschreibung öffnen | Bundesministerium für Verkehr | Referentin/Referent für Bundesverkehrswegeplanung, Investitionspolitik im Referat G 11 (m/w/d) | A13h - A16 | TVÖD-13 - TVÖD-SV | 10115 Berlin | 3 km |  | 15.12.2026 | 05.01.2027"
+    },
     {
       "id": "1522669",
       "employer": "Landeshauptstadt Potsdam",
@@ -46,19 +72,6 @@
       "posted": "14.12.2026",
       "deadline": "13.01.2027",
       "row_text": "1522137 Stellenausschreibung öffnen | Medizinischer Dienst Bund | Produktmanagerin / Produktmanager für digitale Produkte (m/w/d) in Berlin |  | TVöD-Bund E 10 - TVöD-Bund E 12 | 10589 Berlin | 8 km | Hybrid | 14.12.2026 | 13.01.2027"
-    },
-    {
-      "id": "1522101",
-      "employer": "NOW GmbH - Nationale Organisation für den Wandel in der Mobilität",
-      "title": "Manager*in Kommunikation & kommunale Netzwerke",
-      "grade": "",
-      "pay": "TVöD-Bund E 12 - TVöD-Bund E 13",
-      "location": "10623 Berlin",
-      "distance": "8 km",
-      "workplace": "Hybrid",
-      "posted": "14.12.2026",
-      "deadline": "30.12.2026",
-      "row_text": "1522101 Stellenausschreibung öffnen | NOW GmbH - Nationale Organisation für den Wandel in der Mobilität | Manager*in Kommunikation & kommunale Netzwerke |  | TVöD-Bund E 12 - TVöD-Bund E 13 | 10623 Berlin | 8 km | Hybrid | 14.12.2026 | 30.12.2026"
     },
     {
       "id": "1522092",
@@ -124,19 +137,6 @@
       "posted": "09.12.2026",
       "deadline": "10.01.2027",
       "row_text": "1520456 Stellenausschreibung öffnen | DIPF | Leibniz-Institut für Bildungsforschung und Bildungsinformation | Eine*n wissenschaftliche*n Mitarbeiter*in für das Wissensmanagement |  | TV-H E 13 | 10243 Berlin | 4 km | Hybrid | 09.12.2026 | 10.01.2027"
-    },
-    {
-      "id": "1520405",
-      "employer": "Humboldt-Universität zu Berlin",
-      "title": "Wissenschaftliche*r Mitarbeiter*in (m/w/d) an der Professur für Kulturtechniken und Wissensgeschichte",
-      "grade": "",
-      "pay": "TV-L E 13",
-      "location": "10117 Berlin",
-      "distance": "3 km",
-      "workplace": "Hybrid",
-      "posted": "09.12.2026",
-      "deadline": "30.12.2026",
-      "row_text": "1520405 Stellenausschreibung öffnen | Humboldt-Universität zu Berlin | Wissenschaftliche*r Mitarbeiter*in (m/w/d) an der Professur für Kulturtechniken und Wissensgeschichte |  | TV-L E 13 | 10117 Berlin | 3 km | Hybrid | 09.12.2026 | 30.12.2026"
     }
   ]
 }

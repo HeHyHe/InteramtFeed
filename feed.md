@@ -1,8 +1,28 @@
 # INTERAMT Feed
 
-Letzte Aktualisierung: 2026-12-16T01:36:50.316Z
+Letzte Aktualisierung: 2026-12-16T16:20:47.255Z
 
 Sichtbare Treffer: 10
+
+## 1523300 – Eine*n wissenschaftliche*n Mitarbeiter*in für Transferprozesse und Länderkooperationen
+
+- Arbeitgeber: DIPF | Leibniz-Institut für Bildungsforschung und Bildungsinformation
+- Besoldung: 
+- Entgelt: TV-H E 13
+- Ort: 10243 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 16.12.2026
+- Frist: 15.01.2027
+
+## 1522785 – Referentin/Referent für Bundesverkehrswegeplanung, Investitionspolitik im Referat G 11 (m/w/d)
+
+- Arbeitgeber: Bundesministerium für Verkehr
+- Besoldung: A13h - A16
+- Entgelt: TVÖD-13 - TVÖD-SV
+- Ort: 10115 Berlin
+- Arbeitsort: 
+- Eingestellt: 15.12.2026
+- Frist: 05.01.2027
 
 ## 1522669 – Sachbearbeiter/-in (m/w/d) Integrationsbegleitung
 
@@ -33,16 +53,6 @@ Sichtbare Treffer: 10
 - Arbeitsort: Hybrid
 - Eingestellt: 14.12.2026
 - Frist: 13.01.2027
-
-## 1522101 – Manager*in Kommunikation & kommunale Netzwerke
-
-- Arbeitgeber: NOW GmbH - Nationale Organisation für den Wandel in der Mobilität
-- Besoldung: 
-- Entgelt: TVöD-Bund E 12 - TVöD-Bund E 13
-- Ort: 10623 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 14.12.2026
-- Frist: 30.12.2026
 
 ## 1522092 – Geschäftsstelle der Abteilungsleitung Zentrales
 
@@ -93,14 +103,4 @@ Sichtbare Treffer: 10
 - Arbeitsort: Hybrid
 - Eingestellt: 09.12.2026
 - Frist: 10.01.2027
-
-## 1520405 – Wissenschaftliche*r Mitarbeiter*in (m/w/d) an der Professur für Kulturtechniken und Wissensgeschichte
-
-- Arbeitgeber: Humboldt-Universität zu Berlin
-- Besoldung: 
-- Entgelt: TV-L E 13
-- Ort: 10117 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 09.12.2026
-- Frist: 30.12.2026
 
