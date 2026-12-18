@@ -1,8 +1,38 @@
 # INTERAMT Feed
 
-Letzte Aktualisierung: 2026-12-17T11:57:37.926Z
+Letzte Aktualisierung: 2026-12-18T11:39:12.495Z
 
 Sichtbare Treffer: 10
+
+## 1524618 – Referent/-in für digitale Kommunikation und Medienproduktion (m/w/d)
+
+- Arbeitgeber: Stiftung Denkmal für die ermordeten Juden Europas
+- Besoldung: 
+- Entgelt: TVöD-Bund E 11
+- Ort: 10117 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 18.12.2026
+- Frist: 24.01.2027
+
+## 1524376 – Vertretungsprofessur (W2) Fachgebiet Wirtschaftskommunikation, mit dem Schwerpunkt Empirische Markt- und Kommunikationsforschung (m/w/d)
+
+- Arbeitgeber: Hochschule für Technik und Wirtschaft Berlin
+- Besoldung: W2
+- Entgelt: 
+- Ort: 10318 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 18.12.2026
+- Frist: 24.01.2027
+
+## 1524093 – Referent*in Kommunikation
+
+- Arbeitgeber: Stiftung Berlinische Galerie, Landesmuseum für Moderne Kunst
+- Besoldung: 
+- Entgelt: TVöD-VKA E 9c
+- Ort: 10969 Berlin
+- Arbeitsort: Vor Ort
+- Eingestellt: 17.12.2026
+- Frist: 13.01.2027
 
 ## 1523300 – Eine*n wissenschaftliche*n Mitarbeiter*in für Transferprozesse und Länderkooperationen
 
@@ -73,34 +103,4 @@ Sichtbare Treffer: 10
 - Arbeitsort: Vor Ort
 - Eingestellt: 14.12.2026
 - Frist: 11.01.2027
-
-## 1521096 – Arbeitsgruppenleiter/-in (m/w/d) Medienbildung
-
-- Arbeitgeber: Landeshauptstadt Potsdam
-- Besoldung: 
-- Entgelt: TVöD-VKA E 11
-- Ort: 14469 Potsdam
-- Arbeitsort: Hybrid
-- Eingestellt: 10.12.2026
-- Frist: 04.01.2027
-
-## 1520627 – Wissenschaftliche*r Mitarbeiter*in in der Abteilung Integration für das Projekt PRIME (m/w/d/k. A.)
-
-- Arbeitgeber: Dt. Zentrum f. lntegr.- u. Migrat.forsch. (DeZIM) e.V.
-- Besoldung: 
-- Entgelt: TVöD-Bund E 13
-- Ort: 10117 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 09.12.2026
-- Frist: 10.01.2027
-
-## 1520456 – Eine*n wissenschaftliche*n Mitarbeiter*in für das Wissensmanagement
-
-- Arbeitgeber: DIPF | Leibniz-Institut für Bildungsforschung und Bildungsinformation
-- Besoldung: 
-- Entgelt: TV-H E 13
-- Ort: 10243 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 09.12.2026
-- Frist: 10.01.2027
 
