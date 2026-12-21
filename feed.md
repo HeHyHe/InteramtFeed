@@ -1,8 +1,18 @@
 # INTERAMT Feed
 
-Letzte Aktualisierung: 2026-12-20T11:13:48.718Z
+Letzte Aktualisierung: 2026-12-21T13:35:53.163Z
 
 Sichtbare Treffer: 10
+
+## 1524749 – Spezialist*in Digital Publishing
+
+- Arbeitgeber: Deutsche Rentenversicherung Bund
+- Besoldung: 
+- Entgelt: TVöD-Bund E 12
+- Ort: 10713 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 21.12.2026
+- Frist: 11.01.2027
 
 ## 1524618 – Referent/-in für digitale Kommunikation und Medienproduktion (m/w/d)
 
@@ -33,6 +43,16 @@ Sichtbare Treffer: 10
 - Arbeitsort: Vor Ort
 - Eingestellt: 17.12.2026
 - Frist: 13.01.2027
+
+## 1523695 – Mitarbeiter/in MINT-Sensibilisierung (m/w/d)
+
+- Arbeitgeber: Berliner Hochschule für Technik
+- Besoldung: 
+- Entgelt: TV-L E 11
+- Ort: 13353 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 21.12.2026
+- Frist: 11.01.2027
 
 ## 1523300 – Eine*n wissenschaftliche*n Mitarbeiter*in für Transferprozesse und Länderkooperationen
 
@@ -83,24 +103,4 @@ Sichtbare Treffer: 10
 - Arbeitsort: Hybrid
 - Eingestellt: 14.12.2026
 - Frist: 13.01.2027
-
-## 1522092 – Geschäftsstelle der Abteilungsleitung Zentrales
-
-- Arbeitgeber: Senatsverwaltung für Wissenschaft, Gesundheit und Pflege
-- Besoldung: 
-- Entgelt: TV-L E 9b
-- Ort: 10969 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 14.12.2026
-- Frist: 04.01.2027
-
-## 1521907 – Experte (m/w/d) für die Informationsgewinnung mittels OSINT mit sehr guten Kenntnissen in Arabisch
-
-- Arbeitgeber: Bundesamt für Verfassungsschutz
-- Besoldung: A11
-- Entgelt: TVöD-Bund E 11
-- Ort: 12435 Berlin
-- Arbeitsort: Vor Ort
-- Eingestellt: 14.12.2026
-- Frist: 11.01.2027
 

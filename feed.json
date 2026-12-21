@@ -5,9 +5,22 @@
     "radius_km": 50,
     "query": "(soziologie OR sozialwissenschaft OR sozialwissenschaften OR sozialwissenschaftliches OR medienwissenschaft OR medienwissenschaften OR Kommunikationswissenschaften OR Kommunikationswissenschaft OR Kommunikationswissenschaftliches OR kommunikationswissenschaften OR \"public health\") OR \"sozial- oder wirtschaftswissenschaftliches\""
   },
-  "generated_at": "2026-12-20T11:13:48.718Z",
+  "generated_at": "2026-12-21T13:35:53.163Z",
   "visible_results": 10,
   "jobs": [
+    {
+      "id": "1524749",
+      "employer": "Deutsche Rentenversicherung Bund",
+      "title": "Spezialist*in Digital Publishing",
+      "grade": "",
+      "pay": "TVöD-Bund E 12",
+      "location": "10713 Berlin",
+      "distance": "9 km",
+      "workplace": "Hybrid",
+      "posted": "21.12.2026",
+      "deadline": "11.01.2027",
+      "row_text": "1524749 Stellenausschreibung öffnen | Deutsche Rentenversicherung Bund | Spezialist*in Digital Publishing |  | TVöD-Bund E 12 | 10713 Berlin | 9 km | Hybrid | 21.12.2026 | 11.01.2027"
+    },
     {
       "id": "1524618",
       "employer": "Stiftung Denkmal für die ermordeten Juden Europas",
@@ -46,6 +59,19 @@
       "posted": "17.12.2026",
       "deadline": "13.01.2027",
       "row_text": "1524093 Stellenausschreibung öffnen | Stiftung Berlinische Galerie, Landesmuseum für Moderne Kunst | Referent*in Kommunikation |  | TVöD-VKA E 9c | 10969 Berlin | 0 km | Vor Ort | 17.12.2026 | 13.01.2027"
+    },
+    {
+      "id": "1523695",
+      "employer": "Berliner Hochschule für Technik",
+      "title": "Mitarbeiter/in MINT-Sensibilisierung (m/w/d)",
+      "grade": "",
+      "pay": "TV-L E 11",
+      "location": "13353 Berlin",
+      "distance": "7 km",
+      "workplace": "Hybrid",
+      "posted": "21.12.2026",
+      "deadline": "11.01.2027",
+      "row_text": "1523695 Stellenausschreibung öffnen | Berliner Hochschule für Technik | Mitarbeiter/in MINT-Sensibilisierung (m/w/d) |  | TV-L E 11 | 13353 Berlin | 7 km | Hybrid | 21.12.2026 | 11.01.2027"
     },
     {
       "id": "1523300",
@@ -111,32 +137,6 @@
       "posted": "14.12.2026",
       "deadline": "13.01.2027",
       "row_text": "1522137 Stellenausschreibung öffnen | Medizinischer Dienst Bund | Produktmanagerin / Produktmanager für digitale Produkte (m/w/d) in Berlin |  | TVöD-Bund E 10 - TVöD-Bund E 12 | 10589 Berlin | 8 km | Hybrid | 14.12.2026 | 13.01.2027"
-    },
-    {
-      "id": "1522092",
-      "employer": "Senatsverwaltung für Wissenschaft, Gesundheit und Pflege",
-      "title": "Geschäftsstelle der Abteilungsleitung Zentrales",
-      "grade": "",
-      "pay": "TV-L E 9b",
-      "location": "10969 Berlin",
-      "distance": "0 km",
-      "workplace": "Hybrid",
-      "posted": "14.12.2026",
-      "deadline": "04.01.2027",
-      "row_text": "1522092 Stellenausschreibung öffnen | Senatsverwaltung für Wissenschaft, Gesundheit und Pflege | Geschäftsstelle der Abteilungsleitung Zentrales |  | TV-L E 9b | 10969 Berlin | 0 km | Hybrid | 14.12.2026 | 04.01.2027"
-    },
-    {
-      "id": "1521907",
-      "employer": "Bundesamt für Verfassungsschutz",
-      "title": "Experte (m/w/d) für die Informationsgewinnung mittels OSINT mit sehr guten Kenntnissen in Arabisch",
-      "grade": "A11",
-      "pay": "TVöD-Bund E 11",
-      "location": "12435 Berlin",
-      "distance": "6 km",
-      "workplace": "Vor Ort",
-      "posted": "14.12.2026",
-      "deadline": "11.01.2027",
-      "row_text": "1521907 Stellenausschreibung öffnen | Bundesamt für Verfassungsschutz | Experte (m/w/d) für die Informationsgewinnung mittels OSINT mit sehr guten Kenntnissen in Arabisch | A11 | TVöD-Bund E 11 | 12435 Berlin | 6 km | Vor Ort | 14.12.2026 | 11.01.2027"
     }
   ]
 }
