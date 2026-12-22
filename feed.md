@@ -1,8 +1,38 @@
 # INTERAMT Feed
 
-Letzte Aktualisierung: 2026-12-21T13:35:53.163Z
+Letzte Aktualisierung: 2026-12-22T12:59:57.110Z
 
 Sichtbare Treffer: 10
+
+## 1526005 – Redaktionsassistent:in (m/w/d) in der Redaktion ,,Neue Gesellschaft/Frankfurter Hefte" im Referat Analyse und Planung
+
+- Arbeitgeber: Friedrich-Ebert-Stiftung
+- Besoldung: 
+- Entgelt: TVöD-Bund E 11
+- Ort: 10785 Berlin
+- Arbeitsort: Vor Ort
+- Eingestellt: 22.12.2026
+- Frist: 08.01.2027
+
+## 1525791 – Wissenschaftliche*r Mitarbeiter*in in einem Projekt zu Polizei und Künstlicher Intelligenz
+
+- Arbeitgeber: Deutsches Institut für Menschenrechte
+- Besoldung: 
+- Entgelt: TVöD-Bund E 13
+- Ort: 10969 Berlin
+- Arbeitsort: Hybrid
+- Eingestellt: 22.12.2026
+- Frist: 17.01.2027
+
+## 1525714 – Innovationsreferent/in (m/w/d) Smart City: Nachhaltige Quartiersentwicklung und Klimaschutz
+
+- Arbeitgeber: Landeshauptstadt Potsdam
+- Besoldung: 
+- Entgelt: TVöD-VKA E 12
+- Ort: 14469 Potsdam
+- Arbeitsort: Hybrid
+- Eingestellt: 22.12.2026
+- Frist: 11.01.2027
 
 ## 1524749 – Spezialist*in Digital Publishing
 
@@ -73,34 +103,4 @@ Sichtbare Treffer: 10
 - Arbeitsort: 
 - Eingestellt: 15.12.2026
 - Frist: 05.01.2027
-
-## 1522669 – Sachbearbeiter/-in (m/w/d) Integrationsbegleitung
-
-- Arbeitgeber: Landeshauptstadt Potsdam
-- Besoldung: 
-- Entgelt: TVöD-VKA E 9c
-- Ort: 14469 Potsdam
-- Arbeitsort: Hybrid
-- Eingestellt: 15.12.2026
-- Frist: 05.01.2027
-
-## 1522576 – eine Referentin / einen Referenten. (w / m / d) - Berlin
-
-- Arbeitgeber: Bundesministerium für Gesundheit
-- Besoldung: A13h
-- Entgelt: TVöD-Bund E 13
-- Ort: 10117 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 15.12.2026
-- Frist: 06.01.2027
-
-## 1522137 – Produktmanagerin / Produktmanager für digitale Produkte (m/w/d) in Berlin
-
-- Arbeitgeber: Medizinischer Dienst Bund
-- Besoldung: 
-- Entgelt: TVöD-Bund E 10 - TVöD-Bund E 12
-- Ort: 10589 Berlin
-- Arbeitsort: Hybrid
-- Eingestellt: 14.12.2026
-- Frist: 13.01.2027
 
