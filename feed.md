@@ -1,8 +1,18 @@
 # INTERAMT Feed
 
-Letzte Aktualisierung: 2026-12-23T12:44:09.303Z
+Letzte Aktualisierung: 2026-12-24T12:50:04.454Z
 
 Sichtbare Treffer: 10
+
+## 1526729 – Referentin / Referent (m/w/d) Entwicklung Online-Kurse
+
+- Arbeitgeber: Ministerium für Bildung, Jugend und Sport des Landes Brandenburg
+- Besoldung: 
+- Entgelt: TV-L E 13
+- Ort: 14473 Potsdam
+- Arbeitsort: Hybrid
+- Eingestellt: 23.12.2026
+- Frist: 17.01.2027
 
 ## 1526005 – Redaktionsassistent:in (m/w/d) in der Redaktion ,,Neue Gesellschaft/Frankfurter Hefte" im Referat Analyse und Planung
 
@@ -93,14 +103,4 @@ Sichtbare Treffer: 10
 - Arbeitsort: Hybrid
 - Eingestellt: 16.12.2026
 - Frist: 15.01.2027
-
-## 1522785 – Referentin/Referent für Bundesverkehrswegeplanung, Investitionspolitik im Referat G 11 (m/w/d)
-
-- Arbeitgeber: Bundesministerium für Verkehr
-- Besoldung: A13h - A16
-- Entgelt: TVÖD-13 - TVÖD-SV
-- Ort: 10115 Berlin
-- Arbeitsort: 
-- Eingestellt: 15.12.2026
-- Frist: 05.01.2027
 
